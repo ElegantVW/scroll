@@ -51,7 +51,7 @@
       "id": "scroll",
       "name": "Scroll",
       "domain": "Discover",
-      "tagline": "Your first guide to Grove — meet each app, learn its keys, try its runes.",
+      "tagline": "Your first guide to Grove \u2014 meet each app, learn its keys, try its runes.",
       "intro": [
         "Welcome to Grove. Scroll is your guide to the apps in this house.",
         "Each page shows what an app does, how to use it, and which commands",
@@ -59,12 +59,12 @@
         "to your prompt so you can finish the command yourself."
       ],
       "how": [
-        "Tab / Shift-Tab — next / previous lesson; the same cycle across Grove.",
-        "↑/↓ scroll this lesson · PageUp/PageDown move by one screen · wheel also scrolls.",
-        "1–9 or click a footer rune to try its command · Ctrl+F searches all lessons.",
-        "m or Ctrl-p — play/pause book ambience (own mpv; leaves Siren alone).",
-        "On PATH, type to filter; ↑/↓ select · PageUp/PageDown move by a screen · Enter returns a command.",
-        "summon / scroll --path opens PATH directly · q closes the book."
+        "Tab / Shift-Tab \u2014 next / previous lesson; the same cycle across Grove.",
+        "\u2191/\u2193 scroll this lesson \u00b7 PageUp/PageDown move by one screen \u00b7 wheel also scrolls.",
+        "1\u20139 or click a footer rune to try its command \u00b7 Ctrl+F searches all lessons.",
+        "m or Ctrl-p \u2014 play/pause book ambience (own mpv; leaves Siren alone).",
+        "On PATH, type to filter; \u2191/\u2193 select \u00b7 PageUp/PageDown move by a screen \u00b7 Enter returns a command.",
+        "summon / scroll --path opens PATH directly \u00b7 q closes the book."
       ],
       "cli": [
         {
@@ -110,16 +110,16 @@
       "id": "summon",
       "name": "Summon",
       "domain": "Discover",
-      "tagline": "The PATH door — Summon is Scroll wearing a shorter cloak.",
+      "tagline": "The PATH door \u2014 Summon is Scroll wearing a shorter cloak.",
       "intro": [
-        "✦ Summon ✦ does not keep her own library anymore. She opens Scroll",
+        "\u2726 Summon \u2726 does not keep her own library anymore. She opens Scroll",
         "straight on the PATH tab: type a few letters, cast any tool the",
         "system knows. Fae creatures still live under Scroll's other pages."
       ],
       "how": [
-        "`summon` opens Scroll on PATH · type to filter · Enter returns the command name to the shell.",
-        "`summon -x <query> [args…]` runs the first PATH match without a TUI.",
-        "`summon --list` prints PATH names · `summon --refresh` rebuilds the six-hour cache.",
+        "`summon` opens Scroll on PATH \u00b7 type to filter \u00b7 Enter returns the command name to the shell.",
+        "`summon -x <query> [args\u2026]` runs the first PATH match without a TUI.",
+        "`summon --list` prints PATH names \u00b7 `summon --refresh` rebuilds the six-hour cache.",
         "Fae spells live earlier in Scroll; the shell wrapper places the chosen name on the command line."
       ],
       "cli": [
@@ -128,7 +128,7 @@
           "description": "Open Scroll directly on the PATH leaf"
         },
         {
-          "command": "summon -x <cmd> [args…]",
+          "command": "summon -x <cmd> [args\u2026]",
           "description": "Run the first PATH match and pass remaining arguments"
         },
         {
@@ -162,21 +162,22 @@
       "id": "pixie",
       "name": "Pixie",
       "domain": "Mind",
-      "tagline": "Local agent — house tools and a local model, with a web-aware Deep mode.",
+      "tagline": "Local agent \u2014 house tools and a local model, with a web-aware Deep mode.",
       "intro": [
-        "✦ Pixie ✦ is the house's local AI familiar. Menagerie keeps her",
+        "\u2726 Pixie \u2726 is the house's local AI familiar. Menagerie keeps her",
         "own model instance warm; Chat, Build, and Plan work with local",
         "tools and files. Deep can reach the web when research calls for it."
       ],
       "how": [
-        "Bare `pixie` opens the dashboard; `pixie \"…\"` begins a chat.",
+        "Bare `pixie` opens the dashboard; `pixie \"\u2026\"` begins a chat.",
         "`--new` / `--resume` enter a fresh or named thread without the dashboard.",
         "Tab / Shift-Tab changes Chat, Deep, Build, and Plan; `v` shows tool calls.",
-        "If her model sleeps, try `menagerie ensure pixie`."
+        "If her model sleeps, try `menagerie ensure pixie`.",
+        "Options Auto covers WhatsApp while the TUI is gone (`pixie --auto`)."
       ],
       "cli": [
         {
-          "command": "pixie \"…\"",
+          "command": "pixie \"\u2026\"",
           "description": "Chat / agent turn"
         },
         {
@@ -184,12 +185,16 @@
           "description": "Start a new thread directly"
         },
         {
-          "command": "ask \"…\"",
+          "command": "ask \"\u2026\"",
           "description": "Sibling entry to the same engine"
         },
         {
           "command": "menagerie ensure pixie",
           "description": "Wake her model if sleeping"
+        },
+        {
+          "command": "pixie --auto",
+          "description": "WhatsApp Auto linger (priority contacts + everyone else)"
         }
       ],
       "runes": [
@@ -214,17 +219,17 @@
       "id": "menagerie",
       "name": "Menagerie",
       "domain": "Mind",
-      "tagline": "AI control center — which model each familiar wears, and RAM.",
+      "tagline": "AI control center \u2014 which model each familiar wears, and RAM.",
       "intro": [
-        "✦ Menagerie ✦ keeps the living models in their pens. Pixie, Imp,",
+        "\u2726 Menagerie \u2726 keeps the living models in their pens. Pixie, Imp,",
         "and friends each get a port and a budget so the house does not",
         "drown in GGUFs. This is the switchboard, not the chat itself.",
         "Each familiar keeps its own server, port, model binding, and budget."
       ],
       "how": [
         "`menagerie` opens the TUI: apps, models, budget.",
-        "ensure <app> wakes a pen · set <app> <model> rebinds · status all surveys.",
-        "Keys follow the pink list pattern: ↑↓ · Enter · q."
+        "ensure <app> wakes a pen \u00b7 set <app> <model> rebinds \u00b7 status all surveys.",
+        "Keys follow the pink list pattern: \u2191\u2193 \u00b7 Enter \u00b7 q."
       ],
       "cli": [
         {
@@ -233,7 +238,7 @@
         },
         {
           "command": "menagerie status all",
-          "description": "Table: app · model · port · status"
+          "description": "Table: app \u00b7 model \u00b7 port \u00b7 status"
         },
         {
           "command": "menagerie ensure <app>",
@@ -274,16 +279,16 @@
       "id": "imp",
       "name": "Imp",
       "domain": "Mind",
-      "tagline": "Terminal art spirit — wish aloud, receive a crystal of ANSI.",
+      "tagline": "Terminal art spirit \u2014 wish aloud, receive a crystal of ANSI.",
       "intro": [
-        "✦ Imp ✦ paints for the prompt. Speak a wish; a local coder-model",
+        "\u2726 Imp \u2726 paints for the prompt. Speak a wish; a local coder-model",
         "fills a fixed grid; a grumpy haiku cousin may snark in the margin.",
-        "Pieces land in ~/pixie_art. Oh — and he only trusts loopback LLMs."
+        "Pieces land in ~/pixie_art. Oh \u2014 and he only trusts loopback LLMs."
       ],
       "how": [
-        "`imp` — TUI · type a wish · Enter conjures.",
-        "Keys: a animate frames · r refine · s save · g gallery · Tab style · q quit.",
-        "One-shot: imp \"a moonlit mushroom\"  ·  human voice: imp paint \"…\""
+        "`imp` \u2014 TUI \u00b7 type a wish \u00b7 Enter conjures.",
+        "Keys: a animate frames \u00b7 r refine \u00b7 s save \u00b7 g gallery \u00b7 Tab style \u00b7 q quit.",
+        "One-shot: imp \"a moonlit mushroom\"  \u00b7  human voice: imp paint \"\u2026\""
       ],
       "cli": [
         {
@@ -303,7 +308,7 @@
           "description": "Sample frame without a model"
         },
         {
-          "command": "imp --style ascii|unicode|…",
+          "command": "imp --style ascii|unicode|\u2026",
           "description": "Pick a palette mode"
         }
       ],
@@ -334,15 +339,15 @@
       "id": "siren",
       "name": "Siren",
       "domain": "Media",
-      "tagline": "The music vessel — local library, queue, radio, speakers, and free trove.",
+      "tagline": "The music vessel \u2014 local library, queue, radio, speakers, and free trove.",
       "intro": [
-        "✦ Siren ✦ plays local music through mpv and can send sound to",
+        "\u2726 Siren \u2726 plays local music through mpv and can send sound to",
         "speakers on the LAN. Her tabs hold the library, queue, audio, mixer,",
         "free trove, radio, and a live visualizer."
       ],
       "how": [
         "`siren` opens the player. Tab / Shift-Tab cycles views; `h` shows help.",
-        "`p` pauses · `n`/`b` skip · arrows seek · `q` closes the vessel.",
+        "`p` pauses \u00b7 `n`/`b` skip \u00b7 arrows seek \u00b7 `q` closes the vessel.",
         "The trove searches free music; radio streams play without entering the file queue.",
         "Follow can carry local playback to Cave while the headset stays on its own path."
       ],
@@ -385,7 +390,7 @@
         },
         {
           "command": "siren config set <key> <val>",
-          "description": "volume · mouse · gapless · …"
+          "description": "volume \u00b7 mouse \u00b7 gapless \u00b7 \u2026"
         }
       ],
       "runes": [
@@ -420,16 +425,16 @@
       "id": "ether",
       "name": "Ether",
       "domain": "Net",
-      "tagline": "Network weaves — bluetooth, wifi, lan, veil, bridge.",
+      "tagline": "Network weaves \u2014 bluetooth, wifi, lan, veil, bridge.",
       "intro": [
-        "✦ Ether ✦ tends the invisible roads. Live TUI for bt · wifi · lan,",
+        "\u2726 Ether \u2726 tends the invisible roads. Live TUI for bt \u00b7 wifi \u00b7 lan,",
         "a VPN veil when you want privacy, and a phone-hotspot bridge when",
         "the house wifi sulks. Whisper and listen tune your speakers."
       ],
       "how": [
-        "`ether` — live TUI (w/l weave · s scan · n new · d remove · R restart · q).",
-        "`ether status` one-shot report · `ether veil on|off` for the VPN.",
-        "Headphones: whisper ether · speaker: listen ether."
+        "`ether` \u2014 live TUI (w/l weave \u00b7 s scan \u00b7 n new \u00b7 d remove \u00b7 R restart \u00b7 q).",
+        "`ether status` one-shot report \u00b7 `ether veil on|off` for the VPN.",
+        "Headphones: whisper ether \u00b7 speaker: listen ether."
       ],
       "cli": [
         {
@@ -438,7 +443,7 @@
         },
         {
           "command": "ether status",
-          "description": "bt · wifi · lan snapshot"
+          "description": "bt \u00b7 wifi \u00b7 lan snapshot"
         },
         {
           "command": "ether net",
@@ -488,15 +493,15 @@
       "id": "goblin",
       "name": "Goblin",
       "domain": "Net",
-      "tagline": "Mail spirit — aerc IMAP into local text the house can read.",
+      "tagline": "Mail spirit \u2014 aerc IMAP into local text the house can read.",
       "intro": [
-        "✦ Goblin ✦ steals letters from the sky (IMAP) and stacks them as",
+        "\u2726 Goblin \u2726 steals letters from the sky (IMAP) and stacks them as",
         "plain text under his nest. Sync for new mail, list to peek, bundle",
         "when Pixie should summarize the unread pile."
       ],
       "how": [
-        "`goblin` — mail TUI · `goblin sync` — pull UNSEEN to unread/*.txt.",
-        "Keys follow list TUIs (j/k · Enter · q). IDLE watcher can squeak on new mail."
+        "`goblin` \u2014 mail TUI \u00b7 `goblin sync` \u2014 pull UNSEEN to unread/*.txt.",
+        "Keys follow list TUIs (j/k \u00b7 Enter \u00b7 q). IDLE watcher can squeak on new mail."
       ],
       "cli": [
         {
@@ -547,14 +552,14 @@
       "id": "magpie",
       "name": "Magpie",
       "domain": "Net",
-      "tagline": "Private web seeker — DuckDuckGo search and a local, full-screen browser.",
+      "tagline": "Private web seeker \u2014 DuckDuckGo search and a local, full-screen browser.",
       "intro": [
-        "✦ Magpie ✦ searches the web without Google or accounts, then opens",
+        "\u2726 Magpie \u2726 searches the web without Google or accounts, then opens",
         "pages in her own terminal browser. She keeps cookies in memory only,",
         "asks before running site scripts, and can ask local Pixie to summarize."
       ],
       "how": [
-        "Bare `magpie` opens the search den; `magpie \"…\"` searches DuckDuckGo.",
+        "Bare `magpie` opens the search den; `magpie \"\u2026\"` searches DuckDuckGo.",
         "`magpie browse [url]` opens the browser; `/` finds text on the page.",
         "`magpie browse --dump URL` prints page text without the TUI.",
         "The `;` settings panel and `magpie config` share one local config file."
@@ -603,16 +608,16 @@
       "id": "spellbook",
       "name": "Spellbook",
       "domain": "House",
-      "tagline": "File manager — shelves, scrolls, and a path picker shared by the house.",
+      "tagline": "File manager \u2014 shelves, scrolls, and a path picker shared by the house.",
       "intro": [
-        "✦ Spellbook ✦ is the terminal file manager. Browse and tend files",
+        "\u2726 Spellbook \u2726 is the terminal file manager. Browse and tend files",
         "with the keyboard or mouse; other apps use her shared picker when",
         "they need you to choose a path."
       ],
       "how": [
-        "`spellbook [dir]` · j/k or arrows move · l/o/Enter open · h goes to parent.",
-        "Ctrl+L or `:` types a path · `y` yanks · `Y` yanks the shelf · `P` paste-go.",
-        "`?` help · `s` sort · `.` hidden files · `n/d/r/e` create/delete/rename/edit.",
+        "`spellbook [dir]` \u00b7 j/k or arrows move \u00b7 l/o/Enter open \u00b7 h goes to parent.",
+        "Ctrl+L or `:` types a path \u00b7 `y` yanks \u00b7 `Y` yanks the shelf \u00b7 `P` paste-go.",
+        "`?` help \u00b7 `s` sort \u00b7 `.` hidden files \u00b7 `n/d/r/e` create/delete/rename/edit.",
         "`spellbook --pick --output <file> [dir]` serves Tome and Fairy Lantern."
       ],
       "cli": [
@@ -651,15 +656,15 @@
       "id": "tome",
       "name": "Tome",
       "domain": "House",
-      "tagline": "Document reader — open a page of markdown or text.",
+      "tagline": "Document reader \u2014 open a page of markdown or text.",
       "intro": [
-        "✦ Tome ✦ reads. Point her at a file or a directory of readable",
+        "\u2726 Tome \u2726 reads. Point her at a file or a directory of readable",
         "scrolls; she frames them for the terminal. Plans under",
         "~/faeos/docs/plans are excellent late-night material."
       ],
       "how": [
-        "tome ~/faeos/faeOSplan.md — read the plan.",
-        "tome  alone browses readable files nearby. Keys: scroll · q leave."
+        "tome ~/faeos/faeOSplan.md \u2014 read the plan.",
+        "tome  alone browses readable files nearby. Keys: scroll \u00b7 q leave."
       ],
       "cli": [
         {
@@ -697,13 +702,13 @@
       "id": "grimoire",
       "name": "Grimoire",
       "domain": "House",
-      "tagline": "Markdown notes — pages under ~/notes.",
+      "tagline": "Markdown notes \u2014 pages under ~/notes.",
       "intro": [
-        "✦ Grimoire ✦ binds your own spells as markdown. New pages open in",
+        "\u2726 Grimoire \u2726 binds your own spells as markdown. New pages open in",
         "your editor; the TUI helps you wander the shelf of notes."
       ],
       "how": [
-        "`grimoire` — notes TUI · `grimoire new my idea` — create + edit.",
+        "`grimoire` \u2014 notes TUI \u00b7 `grimoire new my idea` \u2014 create + edit.",
         "Keep secrets out of the grimoire if the disk is not your confidant."
       ],
       "cli": [
@@ -733,16 +738,16 @@
       "id": "scry",
       "name": "Scry",
       "domain": "House",
-      "tagline": "Visions of what you already typed — command and output history.",
+      "tagline": "Visions of what you already typed \u2014 command and output history.",
       "intro": [
-        "✦ Scry ✦ keeps the after-images of your shell: commands and their",
+        "\u2726 Scry \u2726 keeps the after-images of your shell: commands and their",
         "answers. Shift-Tab often summons her. Useful when a spell worked",
         "once and the wording has fled your mind."
       ],
       "how": [
-        "`scry` — interactive visions (needs a real TTY).",
+        "`scry` \u2014 interactive visions (needs a real TTY).",
         "Shift-Tab in the fae shell may open her without typing.",
-        "↑↓ browse · Enter expand/use · q leave."
+        "\u2191\u2193 browse \u00b7 Enter expand/use \u00b7 q leave."
       ],
       "cli": [
         {
@@ -771,14 +776,14 @@
       "id": "faectl",
       "name": "Wizard's Tower",
       "domain": "House",
-      "tagline": "Control panel — faectl status and LLM restart.",
+      "tagline": "Control panel \u2014 faectl status and LLM restart.",
       "intro": [
-        "✦ Wizard's Tower ✦ (command: faectl) surveys faeOS services at a",
+        "\u2726 Wizard's Tower \u2726 (command: faectl) surveys faeOS services at a",
         "glance and can restart the local LLM stack when the models sulk."
       ],
       "how": [
-        "`faectl` or `faectl status` — report.",
-        "`faectl restart-llm` — poke the language spirits awake again."
+        "`faectl` or `faectl status` \u2014 report.",
+        "`faectl restart-llm` \u2014 poke the language spirits awake again."
       ],
       "cli": [
         {
@@ -816,14 +821,14 @@
       "id": "eye",
       "name": "The Eye",
       "domain": "House",
-      "tagline": "Process watcher — CPU, RSS, and a careful kill.",
+      "tagline": "Process watcher \u2014 CPU, RSS, and a careful kill.",
       "intro": [
-        "✦ The Eye ✦ never blinks at /proc. Sort by cpu or mem, filter the",
+        "\u2726 The Eye \u2726 never blinks at /proc. Sort by cpu or mem, filter the",
         "crowd, and dismiss a runaway if you must. gentler than a raw kill."
       ],
       "how": [
-        "`eye` — live TUI · ↑↓ move · s cycle sort · filter keys as shown · q quit.",
-        "`eye list 15` — top fifteen once on stdout."
+        "`eye` \u2014 live TUI \u00b7 \u2191\u2193 move \u00b7 s cycle sort \u00b7 filter keys as shown \u00b7 q quit.",
+        "`eye list 15` \u2014 top fifteen once on stdout."
       ],
       "cli": [
         {
@@ -861,14 +866,14 @@
       "id": "vault",
       "name": "Vault",
       "domain": "House",
-      "tagline": "Disk treasure map — what is eating the drive?",
+      "tagline": "Disk treasure map \u2014 what is eating the drive?",
       "intro": [
-        "✦ Vault ✦ weighs directories like a careful dragon. Dive toward the",
+        "\u2726 Vault \u2726 weighs directories like a careful dragon. Dive toward the",
         "heavy chests; Spellbook browses files, Vault finds bloat."
       ],
       "how": [
-        "`vault` opens at $HOME · vault /path · ↑↓ dive · q leave.",
-        "`vault list ~` — one-shot sizes on stdout."
+        "`vault` opens at $HOME \u00b7 vault /path \u00b7 \u2191\u2193 dive \u00b7 q leave.",
+        "`vault list ~` \u2014 one-shot sizes on stdout."
       ],
       "cli": [
         {
@@ -906,14 +911,14 @@
       "id": "alchemy",
       "name": "Alchemy",
       "domain": "House",
-      "tagline": "Pacman cauldron — brew, sip, distill.",
+      "tagline": "Pacman cauldron \u2014 brew, sip, distill.",
       "intro": [
-        "✦ Alchemy ✦ is the package kitchen. Brew installs, sip upgrades,",
+        "\u2726 Alchemy \u2726 is the package kitchen. Brew installs, sip upgrades,",
         "distill cleans the cache, pour un-brews. Pink TUI over pacman."
       ],
       "how": [
-        "`alchemy` — TUI · or brew firefox from the prompt when you know the potion name.",
-        "Needs sudo for brew/sip/distill — the cauldron will ask."
+        "`alchemy` \u2014 TUI \u00b7 or brew firefox from the prompt when you know the potion name.",
+        "Needs sudo for brew/sip/distill \u2014 the cauldron will ask."
       ],
       "cli": [
         {
@@ -925,11 +930,11 @@
           "description": "Search repos"
         },
         {
-          "command": "alchemy brew <pkg…>",
+          "command": "alchemy brew <pkg\u2026>",
           "description": "Install"
         },
         {
-          "command": "alchemy pour <pkg…>",
+          "command": "alchemy pour <pkg\u2026>",
           "description": "Remove"
         },
         {
@@ -963,14 +968,14 @@
       "id": "abacus",
       "name": "Abacus",
       "domain": "House",
-      "tagline": "Calculator — beads that respect order of operations.",
+      "tagline": "Calculator \u2014 beads that respect order of operations.",
       "intro": [
-        "✦ Abacus ✦ counts without drama. REPL for tinkering, or one-shot",
+        "\u2726 Abacus \u2726 counts without drama. REPL for tinkering, or one-shot",
         "quotes for the prompt: abacus \"2+2\"."
       ],
       "how": [
-        "`abacus` — interactive · type expressions · q leave.",
-        "abacus \"sqrt(2)\" — one answer and done."
+        "`abacus` \u2014 interactive \u00b7 type expressions \u00b7 q leave.",
+        "abacus \"sqrt(2)\" \u2014 one answer and done."
       ],
       "cli": [
         {
@@ -999,13 +1004,13 @@
       "id": "quests",
       "name": "Quests",
       "domain": "House",
-      "tagline": "Todo.txt log — small oaths with optional due dates.",
+      "tagline": "Todo.txt log \u2014 small oaths with optional due dates.",
       "intro": [
-        "✦ Quests ✦ is your quest log (todo.txt spirit). Add tasks, mark",
+        "\u2726 Quests \u2726 is your quest log (todo.txt spirit). Add tasks, mark",
         "them done, let Almanac read the calendar side when due dates appear."
       ],
       "how": [
-        "`quests` — TUI or list · `quests add … due:YYYY-MM-DD` from the prompt."
+        "`quests` \u2014 TUI or list \u00b7 `quests add \u2026 due:YYYY-MM-DD` from the prompt."
       ],
       "cli": [
         {
@@ -1017,7 +1022,7 @@
           "description": "Add a quest"
         },
         {
-          "command": "quests add … due:YYYY-MM-DD",
+          "command": "quests add \u2026 due:YYYY-MM-DD",
           "description": "Add with due date"
         }
       ],
@@ -1038,13 +1043,13 @@
       "id": "hourglass",
       "name": "Hourglass",
       "domain": "House",
-      "tagline": "Timer sand — pomodoros and gentle alarms.",
+      "tagline": "Timer sand \u2014 pomodoros and gentle alarms.",
       "intro": [
-        "✦ Hourglass ✦ turns time into visible sand. Twenty-five minutes for",
+        "\u2726 Hourglass \u2726 turns time into visible sand. Twenty-five minutes for",
         "focus, shorter grains for tea. Plays well with Zen when the break hits."
       ],
       "how": [
-        "`hourglass 25` — start a 25-minute pour · `hourglass` alone for the TUI."
+        "`hourglass 25` \u2014 start a 25-minute pour \u00b7 `hourglass` alone for the TUI."
       ],
       "cli": [
         {
@@ -1078,13 +1083,13 @@
       "id": "almanac",
       "name": "Almanac",
       "domain": "House",
-      "tagline": "Calendar hub — listens to Quests and Hourglass.",
+      "tagline": "Calendar hub \u2014 listens to Quests and Hourglass.",
       "intro": [
-        "✦ Almanac ✦ is the day-book. She gathers due quests and hourglass",
+        "\u2726 Almanac \u2726 is the day-book. She gathers due quests and hourglass",
         "rhythms into today's agenda so you need not open three doors."
       ],
       "how": [
-        "`almanac` — hub TUI · `almanac today` — agenda on stdout."
+        "`almanac` \u2014 hub TUI \u00b7 `almanac today` \u2014 agenda on stdout."
       ],
       "cli": [
         {
@@ -1118,16 +1123,16 @@
       "id": "imbue",
       "name": "Imbue",
       "domain": "House",
-      "tagline": "Clipboard memory — what you copied, remembered.",
+      "tagline": "Clipboard memory \u2014 what you copied, remembered.",
       "intro": [
-        "✦ Imbue ✦ remembers CLIPBOARD (and friends). Browse history, re-paste,",
+        "\u2726 Imbue \u2726 remembers CLIPBOARD (and friends). Browse history, re-paste,",
         "or run `imbue watch` so new copies are stored while you work.",
-        "Note: Ctrl+C in a terminal is interrupt — it does not copy. Copy",
+        "Note: Ctrl+C in a terminal is interrupt \u2014 it does not copy. Copy",
         "with your terminal's copy (or Ctrl+Shift+C); watch tracks that."
       ],
       "how": [
-        "`imbue` — history TUI · ↑↓ · Enter re-copy · y print+quit · / filter.",
-        "`imbue watch` — poll clipboard (needs a display bridge: wl/xclip/X11).",
+        "`imbue` \u2014 history TUI \u00b7 \u2191\u2193 \u00b7 Enter re-copy \u00b7 y print+quit \u00b7 / filter.",
+        "`imbue watch` \u2014 poll clipboard (needs a display bridge: wl/xclip/X11).",
         "Without watch, only explicit set/add and TUI actions update history."
       ],
       "cli": [
@@ -1183,16 +1188,16 @@
       "id": "reflection",
       "name": "Reflection",
       "domain": "House",
-      "tagline": "Screenshots & gallery — catch the glass of the desktop.",
+      "tagline": "Screenshots & gallery \u2014 catch the glass of the desktop.",
       "intro": [
-        "✦ Reflection ✦ freezes a moment: full desktop, focused window, or a",
+        "\u2726 Reflection \u2726 freezes a moment: full desktop, focused window, or a",
         "dragged region. Gallery views can go chafa-art or a real image opener."
       ],
       "how": [
-        "reflection full | window | region — capture.",
+        "reflection full | window | region \u2014 capture.",
         "reflection  alone opens the gallery TUI when available.",
         "PrintScreen: terminals rarely deliver that key to apps. Bind it in",
-        "your WM/sxhkd, e.g. Print → reflection full  (simple and reliable)."
+        "your WM/sxhkd, e.g. Print \u2192 reflection full  (simple and reliable)."
       ],
       "cli": [
         {
@@ -1238,13 +1243,13 @@
       "id": "zen",
       "name": "Zen",
       "domain": "House",
-      "tagline": "Browser break on another VT — shell stays free.",
+      "tagline": "Browser break on another VT \u2014 shell stays free.",
       "intro": [
-        "✦ Zen ✦ opens a fullscreen browser on its own virtual terminal so",
-        "your shell is not held hostage. Ctrl+Alt+F7 browser · F1 shell."
+        "\u2726 Zen \u2726 opens a fullscreen browser on its own virtual terminal so",
+        "your shell is not held hostage. Ctrl+Alt+F7 browser \u00b7 F1 shell."
       ],
       "how": [
-        "`zen` start · `zen https://…` open a URL · `zen stop` end the session.",
+        "`zen` start \u00b7 `zen https://\u2026` open a URL \u00b7 `zen stop` end the session.",
         "`zen focus` jump to the browser VT."
       ],
       "cli": [
@@ -1253,7 +1258,7 @@
           "description": "Start browser break"
         },
         {
-          "command": "zen https://…",
+          "command": "zen https://\u2026",
           "description": "Open URL"
         },
         {
@@ -1291,15 +1296,15 @@
       "id": "bulwark",
       "name": "Bulwark",
       "domain": "Ward",
-      "tagline": "Host protection — Aegis, Purity, Sentinel, Ward.",
+      "tagline": "Host protection \u2014 Aegis, Purity, Sentinel, Ward.",
       "intro": [
-        "✦ Bulwark ✦ is the wall and the watch. First-party Rust: firewall",
+        "\u2726 Bulwark \u2726 is the wall and the watch. First-party Rust: firewall",
         "(Aegis), file photographs (Purity), listeners (Sentinel), hunts (Ward).",
-        "This page is the door sign — the deep tour and lab live inside Bulwark."
+        "This page is the door sign \u2014 the deep tour and lab live inside Bulwark."
       ],
       "how": [
-        "`bulwark` — friendly TUI (SAFE / CARE / DANGER) · menu 1–7 · ? help.",
-        "Safe unprivileged: status · ports · ward · purity check · tour.",
+        "`bulwark` \u2014 friendly TUI (SAFE / CARE / DANGER) \u00b7 menu 1\u20137 \u00b7 ? help.",
+        "Safe unprivileged: status \u00b7 ports \u00b7 ward \u00b7 purity check \u00b7 tour.",
         "Aegis apply needs root/CAP and a confirm within ~90s (deadman undo).",
         "Deep practice: follow bulwark tour, then a VM/netns lab when ready."
       ],
@@ -1371,13 +1376,13 @@
       "domain": "Ward",
       "tagline": "Screen lock and graphical login face for startx.",
       "intro": [
-        "✦ Seal ✦ is the pink lock — animated X11 face, PAM auth, idle daemon.",
+        "\u2726 Seal \u2726 is the pink lock \u2014 animated X11 face, PAM auth, idle daemon.",
         "She locks a running session, and can also greet: put seal-login in",
         "your xinitrc so the desktop only starts after a password."
       ],
       "how": [
-        "`seal` — lock now. `seald` — idle auto-lock (user service).",
-        "`seal --greeter --session i3` or `seal-login` — graphical login face.",
+        "`seal` \u2014 lock now. `seald` \u2014 idle auto-lock (user service).",
+        "`seal --greeter --session i3` or `seal-login` \u2014 graphical login face.",
         "Source lives in the bulwark repo (glass/); faeOS keeps launchers.",
         "PAM: /etc/pam.d/seal (bootstrap installs). Failed attempts never unlock."
       ],
@@ -1392,7 +1397,7 @@
         },
         {
           "command": "seal-login",
-          "description": "xinitrc helper → greeter + i3"
+          "description": "xinitrc helper \u2192 greeter + i3"
         },
         {
           "command": "seald",
@@ -1429,15 +1434,15 @@
       "id": "fairy",
       "name": "Fairy Lantern",
       "domain": "Play",
-      "tagline": "Pocket worlds — from-scratch GBA fables.",
+      "tagline": "Pocket worlds \u2014 from-scratch GBA fables.",
       "intro": [
-        "✦ Fairy Lantern ✦ lights ROM fables on a home-grown ARM7TDMI + PPU.",
+        "\u2726 Fairy Lantern \u2726 lights ROM fables on a home-grown ARM7TDMI + PPU.",
         "No libretro middleman. Bare `fairy` opens the home TUI; play a",
         ".gba when you have a cartridge path."
       ],
       "how": [
-        "`fairy` — home TUI · fairy play game.gba — windowed play.",
-        "In play: F5 savestate · F7 load · battery → .sav beside the ROM."
+        "`fairy` \u2014 home TUI \u00b7 fairy play game.gba \u2014 windowed play.",
+        "In play: F5 savestate \u00b7 F7 load \u00b7 battery \u2192 .sav beside the ROM."
       ],
       "cli": [
         {
@@ -1487,13 +1492,13 @@
       "id": "wisp",
       "name": "Wisp",
       "domain": "Play",
-      "tagline": "Local Tapo lights — no cloud, just lanterns on the LAN.",
+      "tagline": "Local Tapo lights \u2014 no cloud, just lanterns on the LAN.",
       "intro": [
-        "✦ Wisp ✦ coaxes Tapo bulbs without the vendor cloud. Discover,",
-        "toggle, color, temperature — fae light under your roof."
+        "\u2726 Wisp \u2726 coaxes Tapo bulbs without the vendor cloud. Discover,",
+        "toggle, color, temperature \u2014 fae light under your roof."
       ],
       "how": [
-        "`wisp` — TUI or help · wisp on|off|toggle · wisp discover on first day."
+        "`wisp` \u2014 TUI or help \u00b7 wisp on|off|toggle \u00b7 wisp discover on first day."
       ],
       "cli": [
         {
@@ -1513,7 +1518,7 @@
           "description": "Find bulbs"
         },
         {
-          "command": "wisp set …",
+          "command": "wisp set \u2026",
           "description": "Color / brightness / temp"
         }
       ],
@@ -1541,13 +1546,13 @@
       "domain": "System",
       "tagline": "Prompt pulse and TTY first-aid after a wild TUI.",
       "intro": [
-        "✦ Tick ✦ redraws living prompt bits (music, status) while idle, and",
+        "\u2726 Tick \u2726 redraws living prompt bits (music, status) while idle, and",
         "respects pixie-screen holds so a TUI is never wiped mid-spell.",
-        "✦ Termfix ✦ cooks a broken terminal back to line-edit sanity after",
+        "\u2726 Termfix \u2726 cooks a broken terminal back to line-edit sanity after",
         "raw-mode mishaps. You want both in the house toolkit."
       ],
       "how": [
-        "`tick status` · `tick on 10` · `tick off`.",
+        "`tick status` \u00b7 `tick on 10` \u00b7 `tick off`.",
         "If the prompt is gibberish or keys echo wrong: `termfix` then try again.",
         "Most fae TUIs already call cleanup; termfix is the spare key."
       ],
@@ -1591,9 +1596,9 @@
       "id": "hearth",
       "name": "Hearth",
       "domain": "System",
-      "tagline": "Multi-user warmth — sessions and auth for the house.",
+      "tagline": "Multi-user warmth \u2014 sessions and auth for the house.",
       "intro": [
-        "✦ Hearth ✦ is faeOS multi-user auth and session switching. Still",
+        "\u2726 Hearth \u2726 is faeOS multi-user auth and session switching. Still",
         "growing into everyday default login; useful where multiple people",
         "share the machine under fae branding."
       ],
@@ -1628,11 +1633,11 @@
       "id": "rift",
       "name": "Rift",
       "domain": "System",
-      "tagline": "A fae terminal emulator — very much still in the works.",
+      "tagline": "A fae terminal emulator \u2014 very much still in the works.",
       "intro": [
-        "✦ Rift ✦ is a from-scratch pink terminal emulator. Expect rough",
+        "\u2726 Rift \u2726 is a from-scratch pink terminal emulator. Expect rough",
         "edges; the house still lives happily on kmscon / existing terms.",
-        "Track progress in faeos/rift — not daily-driver yet."
+        "Track progress in faeos/rift \u2014 not daily-driver yet."
       ],
       "how": [
         "Only for the curious builder. Prefer your current terminal until",
@@ -1656,15 +1661,15 @@
       "id": "mourama",
       "name": "Mourama",
       "domain": "Play",
-      "tagline": "Five-seat Iberian hillfort — the office box is the world.",
+      "tagline": "Five-seat Iberian hillfort \u2014 the office box is the world.",
       "intro": [
-        "✦ Mourama ✦ keeps a citânia: cobre, estanho, seara, orvalho.",
+        "\u2726 Mourama \u2726 keeps a cit\u00e2nia: cobre, estanho, seara, orvalho.",
         "Five seats, no sixth. Native window, local icons, Tailscale reach.",
-        "Server stays on :4747 — LAN only, never the whole internet."
+        "Server stays on :4747 \u2014 LAN only, never the whole internet."
       ],
       "how": [
-        "mourama invite — one-time code, max five seats.",
-        "mourama play — native window (Linux).",
+        "mourama invite \u2014 one-time code, max five seats.",
+        "mourama play \u2014 native window (Linux).",
         "Repo: ElegantVW/mourama. World saves stay 0600 on disk."
       ],
       "cli": [
@@ -1699,9 +1704,9 @@
       "id": "grove",
       "name": "Grove",
       "domain": "Discover",
-      "tagline": "The mother clearing — fire, glass, house, suite.",
+      "tagline": "The mother clearing \u2014 fire, glass, house, suite.",
       "intro": [
-        "✦ Grove ✦ is the bigger picture: Kindling fire, Seal glass,",
+        "\u2726 Grove \u2726 is the bigger picture: Kindling fire, Seal glass,",
         "the house with readable walls, and the faeOS suite.",
         "One page per layer, site and story in ElegantVW/grove."
       ],
@@ -1727,17 +1732,17 @@
       "id": "switcher",
       "name": "Switcher",
       "domain": "System",
-      "tagline": "Alt+Tab window switcher — one held gesture, one panel.",
+      "tagline": "Alt+Tab window switcher \u2014 one held gesture, one panel.",
       "intro": [
-        "✦ Switcher ✦ walks your windows. Hold Alt, tap Tab, let go to",
-        "land — one fae-hud panel holds the whole gesture, newest first.",
+        "\u2726 Switcher \u2726 walks your windows. Hold Alt, tap Tab, let go to",
+        "land \u2014 one fae-hud panel holds the whole gesture, newest first.",
         "fae-cascade keeps new windows from landing in one stack, and",
         "i3-rescue stands watch so a dead i3 never strands the session."
       ],
       "how": [
-        "Alt+Tab — hold Alt, tap Tab to walk, release to land.",
-        "fae-cycle next|prev — same walk for scripts (Mod1+c).",
-        "Binding never fired? Check $XDG_RUNTIME_DIR/fae-cycle.log —",
+        "Alt+Tab \u2014 hold Alt, tap Tab to walk, release to land.",
+        "fae-cycle next|prev \u2014 same walk for scripts (Mod1+c).",
+        "Binding never fired? Check $XDG_RUNTIME_DIR/fae-cycle.log \u2014",
         "it tells 'never fired' apart from 'fired and unseen'."
       ],
       "cli": [
@@ -1771,14 +1776,14 @@
       "id": "tv",
       "name": "TV",
       "domain": "System",
-      "tagline": "CRT shader for kitty — scanlines on demand.",
+      "tagline": "CRT shader for kitty \u2014 scanlines on demand.",
       "intro": [
-        "✦ TV ✦ puts glass over kitty: a picom CRT shader with scanlines.",
-        "The choice persists — tv edits the picom config and restarts the",
+        "\u2726 TV \u2726 puts glass over kitty: a picom CRT shader with scanlines.",
+        "The choice persists \u2014 tv edits the picom config and restarts the",
         "compositor, so the tube stays lit across sessions until you say off."
       ],
       "how": [
-        "`tv on` — light the tube · `tv off` — back to clean pixels.",
+        "`tv on` \u2014 light the tube \u00b7 `tv off` \u2014 back to clean pixels.",
         "Bare `tv` (or `tv status`) reports the current state."
       ],
       "cli": [
