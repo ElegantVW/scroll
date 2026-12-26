@@ -1296,17 +1296,25 @@
       "id": "bulwark",
       "name": "Bulwark",
       "domain": "Ward",
-      "tagline": "Host protection \u2014 Aegis, Purity, Sentinel, Ward.",
+      "tagline": "Host protection \u2014 Aegis, Purity, Sentinel, Ward, the port ledger.",
       "intro": [
         "\u2726 Bulwark \u2726 is the wall and the watch. First-party Rust: firewall",
         "(Aegis), file photographs (Purity), listeners (Sentinel), hunts (Ward).",
-        "This page is the door sign \u2014 the deep tour and lab live inside Bulwark."
+        "Every open/close and verdict lands in a port ledger you can read.",
+        "This page is the door sign \u2014 the deep tour lives inside Bulwark."
       ],
       "how": [
-        "`bulwark` \u2014 friendly TUI (SAFE / CARE / DANGER) \u00b7 menu 1\u20137 \u00b7 ? help.",
+        "`bulwark` \u2014 friendly TUI (SAFE / CARE / DANGER) \u00b7 menu 1\u20138 \u00b7 ? help.",
         "Safe unprivileged: status \u00b7 ports \u00b7 ward \u00b7 purity check \u00b7 tour.",
         "Aegis apply needs root/CAP and a confirm within ~90s (deadman undo).",
-        "Deep practice: follow bulwark tour, then a VM/netns lab when ready."
+        "Your own rule profiles: `aegis profile new <name> --base desktop`",
+        "  plus repeatable `--rule \"allow in tcp 8080\"` (validated on save).",
+        "Ports by choice: `aegis port open|close tcp 8080` \u2014 always logged.",
+        "The ledger: `aegis stats` counts live firewall verdicts;",
+        "  `--live` redraws every 2s; `aegis port who` names both ends",
+        "  of each live connection (client \u2192 server) from /proc, no ss.",
+        "Watch journal: ~/.local/share/faeos/bulwark/logs/ports.jsonl",
+        "  (who opened, which port, when to the millisecond, bytes, why)."
       ],
       "cli": [
         {
@@ -1334,6 +1342,22 @@
           "description": "Raise Aegis (then confirm)"
         },
         {
+          "command": "bulwark aegis profile new lab --base desktop --rule 'allow in tcp 8080'",
+          "description": "Your own rule profile"
+        },
+        {
+          "command": "sudo bulwark aegis port open tcp 8080",
+          "description": "Open a port by choice (logged)"
+        },
+        {
+          "command": "sudo bulwark aegis stats --live",
+          "description": "Live verdict counters + the wire"
+        },
+        {
+          "command": "sudo bulwark aegis port who",
+          "description": "Who owns each end of live connections"
+        },
+        {
           "command": "bulwark purity baseline|check",
           "description": "File integrity photo / diff"
         },
@@ -1356,6 +1380,11 @@
         {
           "label": "ward",
           "command": "bulwark ward",
+          "kind": "run"
+        },
+        {
+          "label": "stats",
+          "command": "bulwark aegis stats",
           "kind": "run"
         },
         {
