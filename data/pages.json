@@ -1296,15 +1296,16 @@
       "id": "bulwark",
       "name": "Bulwark",
       "domain": "Ward",
-      "tagline": "Host protection \u2014 Aegis, Purity, Sentinel, Ward, the port ledger.",
+      "tagline": "Host protection \u2014 Aegis, Purity, Sentinel, Ward, the port ledger, the decoy Vault.",
       "intro": [
         "\u2726 Bulwark \u2726 is the wall and the watch. First-party Rust: firewall",
         "(Aegis), file photographs (Purity), listeners (Sentinel), hunts (Ward).",
-        "Every open/close and verdict lands in a port ledger you can read.",
+        "Every open/close and verdict lands in a port ledger you can read,",
+        "and a decoy Vault answers strangers on ports nobody should knock.",
         "This page is the door sign \u2014 the deep tour lives inside Bulwark."
       ],
       "how": [
-        "`bulwark` \u2014 friendly TUI (SAFE / CARE / DANGER) \u00b7 menu 1\u20138 \u00b7 ? help.",
+        "`bulwark` \u2014 friendly TUI (SAFE / CARE / DANGER) \u00b7 menu 1\u20139 \u00b7 ? help.",
         "Safe unprivileged: status \u00b7 ports \u00b7 ward \u00b7 purity check \u00b7 tour.",
         "Aegis apply needs root/CAP and a confirm within ~90s (deadman undo).",
         "Your own rule profiles: `aegis profile new <name> --base desktop`",
@@ -1313,6 +1314,14 @@
         "The ledger: `aegis stats` counts live firewall verdicts;",
         "  `--live` redraws every 2s; `aegis port who` names both ends",
         "  of each live connection (client \u2192 server) from /proc, no ss.",
+        "Ward can act: in the TUI Ward screen press K on a finding to stop",
+        "  that process (y confirms, Esc cancels); CLI: `bulwark wardkill <pid>`.",
+        "  Every kill is journaled (process-kill / ward-remediation).",
+        "The Vault: `bulwark vault init` writes decoy ID/card/medical vaults",
+        "  with RSA-lookalike canary keys (DECOY \u2014 open nothing);",
+        "  `bulwark vault serve` answers on 2121/8022/1337 as your user,",
+        "  never root. A stranger's knock journals honeypot-touch, updates",
+        "  ALERT.json, and beeps. `vault install` keeps doors up after reboot.",
         "Watch journal: ~/.local/share/faeos/bulwark/logs/ports.jsonl",
         "  (who opened, which port, when to the millisecond, bytes, why)."
       ],
@@ -1328,6 +1337,10 @@
         {
           "command": "bulwark ward",
           "description": "Hostile-pattern hunt"
+        },
+        {
+          "command": "bulwark wardkill <pid>",
+          "description": "Stop a process the ward found"
         },
         {
           "command": "bulwark ports",
@@ -1364,6 +1377,10 @@
         {
           "command": "bulwark tour",
           "description": "Themed first walk"
+        },
+        {
+          "command": "bulwark vault init|serve|status|install",
+          "description": "Decoy vault doors + tripwire"
         }
       ],
       "runes": [
@@ -1396,6 +1413,11 @@
           "label": "back",
           "command": "",
           "kind": "back"
+        },
+        {
+          "label": "vault",
+          "command": "bulwark vault status",
+          "kind": "run"
         }
       ]
     },
