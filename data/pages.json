@@ -1321,6 +1321,11 @@
         "  with RSA-lookalike canary keys (DECOY \u2014 open nothing);",
         "  `bulwark vault serve` answers on 2121/8022/1337 as your user,",
         "  never root. A stranger's knock journals honeypot-touch, updates",
+        "  Each key hides behind an arcade game \u2014",
+        "  tetris \u2192 ids, snake \u2192 cards, breakout \u2192 medical.",
+        "  A peer must WIN to receive the decoy key, and every knock,",
+        "  game and hand-over journals + updates ALERT.json + sounds",
+        "  a siren. Play yourself: `bulwark vault play tetris`.",
         "  ALERT.json, and beeps. `vault install` keeps doors up after reboot.",
         "Watch journal: ~/.local/share/faeos/bulwark/logs/ports.jsonl",
         "  (who opened, which port, when to the millisecond, bytes, why)."
@@ -1381,6 +1386,10 @@
         {
           "command": "bulwark vault init|serve|status|install",
           "description": "Decoy vault doors + tripwire"
+        },
+        {
+          "command": "bulwark vault play tetris|snake|breakout",
+          "description": "Win the vault arcade, see the decoy key"
         }
       ],
       "runes": [
